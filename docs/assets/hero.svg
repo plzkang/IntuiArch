@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-labelledby="title desc">
+  <title id="title">IntuiArch — Microarchitectural Intuition Benchmark</title>
+  <desc id="desc">Minimalist IntuiArch banner: SystemVerilog microarchitecture design benchmark on IHP SG13G2.</desc>
+  <rect x="0.5" y="0.5" width="959" height="175" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Minimalist geometric floorplan mark -->
+  <g transform="translate(52, 48)">
+    <rect x="0" y="0" width="80" height="80" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="14" y="14" width="22" height="22" rx="4" fill="#3b71ca"/>
+    <rect x="44" y="14" width="22" height="36" rx="4" fill="none" stroke="#0f172a" stroke-width="2"/>
+    <rect x="14" y="46" width="22" height="20" rx="4" fill="none" stroke="#64748b" stroke-width="1.8"/>
+    <path d="M36 25 H44 M25 36 V46 M36 56 H55 V50" fill="none" stroke="#3b71ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="55" cy="56" r="2.5" fill="#3b71ca"/>
+  </g>
+
+  <!-- Crisp minimalist typography -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, 'Noto Sans CJK SC', sans-serif">
+    <text x="164" y="88" fill="#0f172a" font-size="46" font-weight="700" letter-spacing="-1">IntuiArch</text>
+    <text x="166" y="122" fill="#475569" font-size="17" font-weight="400">SystemVerilog microarchitecture &amp; post-route PPA benchmark</text>
+  </g>
+
+  <!-- Swiss-aligned right spec column -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b" text-anchor="end">
+    <text x="908" y="88" fill="#3b71ca" font-weight="600">IHP SG13G2 · 130nm</text>
+    <text x="908" y="122">12 tasks · 48 workloads</text>
+  </g>
+</svg>

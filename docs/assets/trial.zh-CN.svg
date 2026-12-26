@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title desc">
+  <title id="title">一次 IntuiArch 试验</title>
+  <desc id="desc">模型提交首版设计，再经过四个窗口改进。首交和终稿的成绩权重分别为 25% 和 75%。</desc>
+  <defs>
+    <pattern id="grid" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r=".9" fill="#284159"/>
+    </pattern>
+    <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#8ca8be"/>
+    </marker>
+  </defs>
+  <rect width="960" height="228" rx="16" fill="#101f30"/>
+  <rect width="960" height="228" rx="16" fill="url(#grid)"/>
+  <g fill="none" stroke="#8ca8be" stroke-width="2.5" marker-end="url(#tip)">
+    <path d="M159 84H249"/><path d="M349 84H429"/><path d="M529 84H609"/><path d="M709 84H799"/>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M110 112V167L126 183H346" stroke="#60decb"/>
+    <path d="M850 112V167L834 183H614" stroke="#fbc375"/>
+    <path d="M294 45V35H362M598 35H666V45" stroke="#557089" stroke-width="1.5"/>
+  </g>
+  <g font-family="Arial, 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600" font-size="21">
+    <text x="110" y="42" fill="#60decb">首交 RTL</text>
+    <text x="480" y="42" fill="#ccdae8">公开反馈与改进</text>
+    <text x="850" y="42" fill="#fbc375">终稿 RTL</text>
+    <g fill="#21394e" stroke="#6386a3" stroke-width="1.5">
+      <rect x="62" y="56" width="96" height="56" rx="9" fill="#60decb" stroke="#60decb"/>
+      <rect x="252" y="56" width="96" height="56" rx="9"/>
+      <rect x="432" y="56" width="96" height="56" rx="9"/>
+      <rect x="612" y="56" width="96" height="56" rx="9"/>
+      <rect x="802" y="56" width="96" height="56" rx="9" fill="#fbc375" stroke="#fbc375"/>
+    </g>
+    <g fill="#f5f9fc" font-size="28" font-weight="700">
+      <text x="110" y="94" fill="#101f30">C0</text><text x="300" y="94">C1</text>
+      <text x="480" y="94">C2</text><text x="660" y="94">C3</text><text x="850" y="94" fill="#101f30">C4</text>
+    </g>
+    <text x="230" y="169" fill="#60decb" font-size="26">25%</text>
+    <text x="730" y="169" fill="#fbc375" font-size="26">75%</text>
+    <rect x="344" y="155" width="272" height="56" rx="9" fill="#192f43" stroke="#628099"/>
+    <text x="480" y="190" fill="#f5f9fc" font-size="22">本次试验得分</text>
+  </g>
+</svg>

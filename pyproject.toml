@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intuiarch"
+version = "0.1.0.dev0"
+description = "SystemVerilog benchmarks for language models and coding agents"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+intuiarch = "intuiarch.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["intuiarch", "intuiarch.contracts", "intuiarch.model", "intuiarch.model.largegate"]
+
+[tool.setuptools.package-data]
+"intuiarch.model.largegate" = ["*.cc", "*.sh"]
+"intuiarch.model" = ["sha256.txt", "common.lock.json", "ihp/*.sh", "ihp/*.tcl", "ihp/*.sdc", "flow/*.sh", "flow/*.tcl"]
+
+[project.urls]
+Repository = "https://github.com/plzkang/IntuiArch"

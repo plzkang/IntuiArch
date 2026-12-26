@@ -1,0 +1,8 @@
+include LICENSE README.md README.zh-CN.md
+include examples/model-providers.json
+recursive-include docs *.md *.svg *.png
+recursive-include tests *.py
+
+recursive-include scripts/ihp *.sh *.md *.py *.json *.tcl *.v *.cc
+recursive-include src/intuiarch/model/ihp *.sh *.tcl *.sdc
+recursive-include src/intuiarch/model/flow *.sh *.tcl

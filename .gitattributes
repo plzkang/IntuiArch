@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sv text eol=lf
+*.svh text eol=lf
+*.S text eol=lf
+*.json text eol=lf
+*.png binary

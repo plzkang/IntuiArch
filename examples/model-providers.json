@@ -1,0 +1,32 @@
+[
+  {
+    "id": "codex-a",
+    "provider": "codex",
+    "model": "your-codex-model",
+    "effort": "medium"
+  },
+  {
+    "id": "claude-a",
+    "provider": "claude-code",
+    "model": "your-claude-code-model",
+    "effort": "medium"
+  },
+  {
+    "id": "google-a",
+    "provider": "antigravity",
+    "model": "your-antigravity-model"
+  },
+  {
+    "id": "deepseek-a",
+    "provider": "dsh",
+    "model": "your-dsh-model",
+    "effort": "high"
+  },
+  {
+    "id": "api-a",
+    "provider": "api",
+    "model": "org/your-model",
+    "base_url": "https://api.example.com/v1",
+    "key_env": "INTUIARCH_API_KEY"
+  }
+]

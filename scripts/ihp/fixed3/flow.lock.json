@@ -1,0 +1,131 @@
+{
+  "binaries": {
+    "g++": "ad9c7cecc1abde5f9da20189dad25b53bf0ff1c6abd7cfed5545455bbd7b1fc7",
+    "iverilog": "a6071e4b4a68feafca0c8ee0e6aa275eee9a43a108c62801cfd1eca6eab6d8a3",
+    "iverilog-vpi": "a9e33b714d84f72e8eff1351eeec25c78794d37da49099e4886b73830faa90e1",
+    "openroad": "2d7fcf18820db2f042355364f4c2679250d8cc61eb982869277b552aede52ffa",
+    "python3": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a",
+    "sta": "e6213e23bd8998b6869d124cf27810747acd4902fc905b246f11bbfa6fa440bd",
+    "vvp": "a10bd7d4a0850308ac8c2c98115b6a3084f9be978307610f2a521190c28f4023",
+    "yosys": "88c0a12bb814a1a8716b1ae10b482e35d3005ed558e1f5f626b3dc983ea3abd0",
+    "yosys-abc": "001a99fb8648794076dd238e42f3bd8c5112a4b8bd89660883325a7e0d006043"
+  },
+  "clock_ns": 20,
+  "order": [
+    "base",
+    "hold"
+  ],
+  "physical_gates": [
+    "constrained",
+    "drc",
+    "electrical",
+    "hold",
+    "routed",
+    "setup"
+  ],
+  "platform": {
+    "activity": "zero delay gate simulation, synchronized to the transaction window",
+    "backend_seconds": 3600,
+    "clock_ns": 20,
+    "converter": "e97229a7306903c16b3687ef327efbeac37cb2627f4f71646fad3575c9e3b322",
+    "corner": "typ_1p20V_25C",
+    "driver": "334db1803c5ac0aee93df15cfa3db068680d563d4827bff0145ebd53be3735c8",
+    "id": "ihp-sg13g2-tt-50MHz-common4",
+    "maximum_file_gib": 8,
+    "maximum_ram_gib": 12,
+    "scripts": {
+      "flow/implement.sh": "03ad10d8c6a3b4ef01fdc11b6875459bebe0e73fad521151d2d4868b715db690",
+      "flow/route.tcl": "7d5d0b73fe7a00520bcd01d6a8d52bd6d64d33d813785f441d81af0df7e177e6",
+      "ihp/constraints.sdc": "73c78dc76eaeb7523a4b850fd16f1ad83c04952a27c7b24a520367f4b1310d04",
+      "ihp/implement.sh": "d8343f0b4ba3f8f275e0d1f3e1c516b33fdc2b8915c027811739837547d30899",
+      "ihp/liberty.tcl": "1e24094a44c615af580257d72976f79718d12922fe59faf6641b9872fa5837d3",
+      "ihp/parasitics.tcl": "80336dca126b8e5f7da273a279b4a8fd9cc5672f7ec3dd76bef27a1321978f01",
+      "ihp/route.tcl": "45e7fd1e731ac06fa0513a2b9350bfdea8b45f3fc601a0ab52e40cee35652847",
+      "ihp/synth.tcl": "536370fc74bdbeaf52f4b03e81a10cfb1b2f4bf57716826138aaa76ec8c09439",
+      "ihp/timing.tcl": "cca3412a9ed62287a1e41868ac886bbab433398cbed8d7d8c95db0a4f97df7a5"
+    },
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "software": {
+      "openroad": "26Q4-4762-g07f88e8e60",
+      "sta": "3.2.0"
+    },
+    "workers": 3
+  },
+  "protocol": "intuiarch.common-implementation/3",
+  "recovery": {
+    "max_deficit_ps": 250,
+    "max_retries_per_seed": 1,
+    "requires_complete_route": true,
+    "same_rtl": true,
+    "same_seed": true,
+    "triggers": [
+      "hold"
+    ]
+  },
+  "routes": [
+    1,
+    2,
+    3
+  ],
+  "selection": "first closed layout",
+  "sources": {
+    "driver": "45a59023e8d4e45bf7ced98821e295808813cebcd2d534c4a82dd543b5b91716",
+    "framework": {
+      "batch.py": "765f06ce114c6b71ec9ca356adb0f89e8948e3deb0c6a05898a2d6e8d485b20f",
+      "contracts/__init__.py": "3457e1c33372d190834b0f3612f5a9e2eb8d4c01cdbc1ffd378957e056da1ac9",
+      "contracts/_detector.py": "5355d607d786daf1d7e71346b70acf74aaf2400f1f986c8eaf063617eba35abf",
+      "contracts/_hbm.py": "1cf00e3375f73d9f971bfc656ada81ee27c331ec2323fb8fa04d766a6d92eb61",
+      "contracts/_link.py": "00b9ade4946fc2226a21577eabbd88707ae88afc7ca07f81b122d9ae1b4d07cc",
+      "contracts/_nand.py": "f67fb8a58a9712f946b8a8cbcc20fcd38db17c9b40dc6b5c5e29ffa9b62deadb",
+      "contracts/_radar.py": "614f88bf7f2385236e0f81c236238747c31da5c593f2aeabec094bc3cb8000af",
+      "contracts/_rv64.py": "cc9968f818ea8d3404cddc4512a4e2879c1e210df6e5a70bba0e152b3c3836d8",
+      "contracts/_stream.py": "c8fbc024841e5e5b334e48c6b5e9af9c3ecc8effa02876fb2d2bfa5bd558a6d8",
+      "contracts/t01.py": "75963e28c1c681c4052eb4ac55b4a3059915106fd862351a5cf44cda35d0e52d",
+      "contracts/t02.py": "6d11283792a84554bbdad43b6de158904920ea734a54b7224b5b0c66e90973a2",
+      "contracts/t02_04_bus.py": "ac88e4ef46c63fce95ae314f98874ea2121f85f155beea2466770ce98e99ad8a",
+      "contracts/t03.py": "1cfedb907e336d429d9c8f55816b1c70735d015b1ec2867665dc96a5b914cf3d",
+      "contracts/t04.py": "a0741c2b50e3d68d5aa6805110d80fe14243c92ab1ed0338fbc0c794238f5824",
+      "contracts/t05.py": "8e98b8b79ded87f1d9592cec0613516d01d228b8942e4eec70ddbc1c869520dc",
+      "contracts/t06.py": "69289cc2be37e6edb41c3690f6d7af00aa5615717b0b72ca0b367b7d3935c19e",
+      "contracts/t07.py": "1a5fd5f8bf776cec32636b08d661936bb231a29b7f79e8e5d749d2cb59ff0a7b",
+      "contracts/t08.py": "7bb6e738adddee6f89b7201eda166084d5f2417cf4288d1ffa54aad96d53b112",
+      "contracts/t09.py": "e330762ef1ebc489648cc3c9ff789da212d467330b57a6042e14617b3e2be382",
+      "contracts/t10.py": "eaeae1dcae486a829e8a1be79f7efb270862f6d37c23762f70c501c4429dadf2",
+      "contracts/t11.py": "0b0596e3ba34987482525d03c416ee449c0714537b311a6bc16a9026948e8f60",
+      "contracts/t12.py": "c51c77b9ad546feaf9fcb91c553bd834786a0ea220da581eeb0eda5b92a45604",
+      "evidence.py": "561a8c995e6c0063f57f2b75209f4eb163742e769e63fe0940eb144901f4d815",
+      "interface.py": "8adb637d085b941aacb34b6df5de9f5fbefc5cea81a45e9487030f58398d5e8d",
+      "model/activity.py": "2101f4f06dbd1c4b7701908db71979d840081dd0ce7c994b8b42ebe4dc187299",
+      "model/hardware.py": "334db1803c5ac0aee93df15cfa3db068680d563d4827bff0145ebd53be3735c8",
+      "model/judge.py": "5004d215fdbb684f626e76b44d145a02a7b08c38119ecc16dbf494443619e75a",
+      "model/macro.py": "994c01e12a35a60d325e30bbeece0e2f08fff6d00652d9976afaacc6204c8ecc",
+      "protocol.py": "62846a0b1534bf7032265efbd0a220edf93a761e181f9f24d0e73a240720c8db",
+      "scoring.py": "0227d9adb95487efbecd2eb2f4350694e5959c7fb4cd70ea15df8bd3193dc93b",
+      "session.py": "1c39f621cd113ce7880f1a6193ff3152eb876dcc1dbfa3f59bf68dfe3421d80f"
+    },
+    "kernel": {
+      "build.sh": "ae9828a6f207cfd99fe871735e5d955ea053482946fbef171ebcd6525fd4c3ea",
+      "gated.py": "eb7063a01367ae2e7dc482b80133f26008554b56bac444a14a4af99a8723caab",
+      "largegate.cc": "a3e0bb58e802eaad7abaa744cc04c1849dc7ed1d28b0c9db3a18b4a06f41c401",
+      "measure.py": "0ea26d8880ebc6d79df11c6d875c55bd929210b0df851a7a347bb68a2ce4ff53",
+      "prepare.py": "6b34a9c917701313b89d60b3673bf91ddb4c8d34b0f374342eab95f71f2746f7"
+    },
+    "revision_driver": "38dec345559562a40cd4b6b6e05952401a9c84b2d42963d90d0bb3873ef4a318",
+    "route_driver": "7de2ecb1f4bd71a646fe06b36db6dbb0a713b569128a7a0ca3cd9dcb70232ec0",
+    "steps": {
+      "base": "7d5d0b73fe7a00520bcd01d6a8d52bd6d64d33d813785f441d81af0df7e177e6",
+      "hold": "817c3be8af1d214146cd851dc00b3d9b55f4da67de1d493239ce7a4bdbe992d2"
+    },
+    "supply_audit": "0572f84a1b426ab765981b50530e714d6cbb9be3f9ee020ec941b2e6b7d9b384"
+  },
+  "technology": "444a1dba04b6b3c65ad77761f8ecc4db4715c95b12e33ec46ae72a647df32c4f",
+  "tools": {
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "vvp": "Icarus Verilog runtime version 12.0 (stable) ()",
+    "yosys": "Yosys 0.33 (git sha1 2584903a060)"
+  }
+}
